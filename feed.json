@@ -1,25 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-14T13:12:59.573Z",
+  "generatedAt": "2026-11-30T13:13:20.369Z",
   "status": "partial",
-  "periodStart": "2026-11-01",
-  "periodEnd": "2026-11-14",
-  "nextRefreshAt": "2026-12-01T00:00:00+11:00",
+  "periodStart": "2026-11-15",
+  "periodEnd": "2026-11-30",
+  "nextRefreshAt": "2026-12-15T00:00:00+11:00",
   "coverage": [
     {
       "brand": "KEF",
       "category": "Speakers",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. KEF LSX II LT featured as a compact streaming system.",
       "sources": [
         {
-          "label": "international.kef.com",
-          "url": "https://international.kef.com/blogs/news/xio-new-wireless-surround-update"
-        },
-        {
-          "label": "ap.kef.com",
-          "url": "https://ap.kef.com/blogs/news/the-art-of-sound-when-hifi-speakers-become-sculptural-objects"
+          "url": "https://www.whathifi.com/hi-fi/stereo-systems/want-hi-fi-sound-without-the-fuss-this-multi-talented-kef-streaming-system-is-the-perfect-place-to-start",
+          "label": "whathifi.com"
         }
       ]
     },
@@ -27,12 +23,12 @@
       "brand": "Sonos",
       "category": "Speakers",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. Sonos Ace Ultra buying coverage.",
       "sources": [
         {
-          "label": "en.community.sonos.com",
-          "url": "https://en.community.sonos.com/product-updates/10th-nov-2026-new-sonos-app-player-updates-now-available-6935200"
+          "url": "https://www.whathifi.com/headphones/wireless-headphones/sonos-sophomore-wireless-headphones-are-a-big-improvement-but-are-they-worth-it-this-black-friday",
+          "label": "whathifi.com"
         }
       ]
     },
@@ -40,12 +36,12 @@
       "brand": "Bowers & Wilkins",
       "category": "Speakers",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source page. The retained item is explicitly context, not a newly established product launch or a claim that no news exists.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. Bowers & Wilkins 800 Series Diamond D5 in 2026 roundup.",
       "sources": [
         {
-          "label": "cnn.com",
-          "url": "https://www.cnn.com/cnn-underscored/electronics/bowers-wilkins-headphones-2026-11-05"
+          "url": "https://www.gearpatrol.com/audio/best-new-hi-fi-speakers-2026-november-update/",
+          "label": "gearpatrol.com"
         }
       ]
     },
@@ -53,12 +49,12 @@
       "brand": "Klipsch",
       "category": "Speakers",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. Klipsch Stratos headphones in the specialist press.",
       "sources": [
         {
-          "label": "whathifi.com",
-          "url": "https://www.whathifi.com/headphones/wired-headphones/klipsch-promises-stratospheric-sound-and-sky-high-comfort-from-its-latest-duo-of-high-end-wired-headphones"
+          "url": "https://hifitrends.com/2026/11/21/klipsch-and-onkyo-celebrate-80-years-with-a-one-two-punch-for-personal-hi-fi-the-stratos-headphones-and-ha-70-amp-dac/",
+          "label": "hifitrends.com"
         }
       ]
     },
@@ -66,12 +62,12 @@
       "brand": "Focal",
       "category": "Speakers",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source page. The retained item is explicitly context, not a newly established product launch or a claim that no news exists.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. A listener compares active monitors for a living room.",
       "sources": [
         {
-          "label": "gearpatrol.com",
-          "url": "https://www.gearpatrol.com/audio/focal-theva-loudspeakers-november-2026-sale/"
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/living-room-active-setup-focal-shape-65-vs-kali-audio-in-8-v2-paired-with-wiim-pro-plus.74468/",
+          "label": "audiosciencereview.com"
         }
       ]
     },
@@ -79,12 +75,12 @@
       "brand": "Monitor Audio",
       "category": "Speakers",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. What Hi-Fi? covers Monitor Audio Bronze 50 7G speakers.",
       "sources": [
         {
-          "label": "monitoraudio.com",
-          "url": "https://www.monitoraudio.com/en/stories/christmas-gift-guide-2026/"
+          "url": "https://www.whathifi.com/speakers/hi-fi-speakers/hurry-monitor-audios-five-star-standmounts-have-plummeted-to-their-lowest-ever-price-this-black-friday",
+          "label": "whathifi.com"
         }
       ]
     },
@@ -92,12 +88,12 @@
       "brand": "Martin Logan",
       "category": "Speakers",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched both spaced and MartinLogan brand spellings; reviewed the dated but old news archive and the undated current range page. Current range context is retained, without assigning a November launch date.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. MartinLogan Motion XT speaker design.",
       "sources": [
         {
-          "label": "martinlogan.com",
-          "url": "https://www.martinlogan.com/category/our-speakers"
+          "url": "https://www.martinlogan.com/category/our-speakers",
+          "label": "martinlogan.com"
         }
       ]
     },
@@ -105,12 +101,12 @@
       "brand": "JBL",
       "category": "Speakers",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. JBL 305P MK3 measurements published.",
       "sources": [
         {
-          "label": "jblpro.com",
-          "url": "https://jblpro.com/en-US/news/jbl-professional-introduces-3-series-mkiii-powered-studio-monitors-and-subwoofer"
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/jbl-305p-mk3-review.74617/",
+          "label": "audiosciencereview.com"
         }
       ]
     },
@@ -118,12 +114,12 @@
       "brand": "Arcam",
       "category": "Electronics",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. What Hi-Fi? outlines Arcam A15+ features.",
       "sources": [
         {
-          "label": "whathifi.com",
-          "url": "https://www.whathifi.com/hi-fi/cd-players/what-hi-fi-awards-2026-four-superb-cd-players-with-outstanding-sound-quality-send-us-into-a-spin"
+          "url": "https://www.whathifi.com/hi-fi/stereo-amplifiers/both-of-arcams-award-winning-stereo-amplifiers-are-discounted-ahead-of-cyber-monday-but-which-should-you-pick",
+          "label": "whathifi.com"
         }
       ]
     },
@@ -131,12 +127,12 @@
       "brand": "Hegel",
       "category": "Electronics",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source page. The retained item is explicitly context, not a newly established product launch or a claim that no news exists.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. Hi-Fi News features Hegel H200.",
       "sources": [
         {
-          "label": "noteworthyaudio.com",
-          "url": "https://www.noteworthyaudio.com/blogs/news/hegel-amplifiers-compared"
+          "url": "https://www.zinio.com/au/publications/hi-fi-news/1303/issues/736592/articles",
+          "label": "zinio.com"
         }
       ]
     },
@@ -144,12 +140,12 @@
       "brand": "Eversolo",
       "category": "Electronics",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. Eversolo details forthcoming DAC-R8.",
       "sources": [
         {
-          "label": "blog.eversolo.com",
-          "url": "https://blog.eversolo.com/2026/11/eversolo-announces-new-distribution-partnership-with-emilai-in-japan/"
+          "url": "https://www.stereonet.com/news/eversolo-dac-r8-brings-dual-r2r-design-to-hi-fi",
+          "label": "stereonet.com"
         }
       ]
     },
@@ -157,12 +153,12 @@
       "brand": "WiiM",
       "category": "Electronics",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. Streamer and active monitors discussed together.",
       "sources": [
         {
-          "label": "faq.wiimhome.com",
-          "url": "https://faq.wiimhome.com/en/support/solutions/articles/72000639189-wiim-home-app-release-notes"
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/living-room-active-setup-focal-shape-65-vs-kali-audio-in-8-v2-paired-with-wiim-pro-plus.74468/",
+          "label": "audiosciencereview.com"
         }
       ]
     },
@@ -170,12 +166,12 @@
       "brand": "NAD",
       "category": "Electronics",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. NAD 3020 enters What Hi-Fi?’s Hall of Fame.",
       "sources": [
         {
-          "label": "nadelectronics.com",
-          "url": "https://nadelectronics.com/blogs/news/the-pleasure-of-listening-to-cds-with-the-nad-c-569"
+          "url": "https://www.whathifi.com/av/a-legendary-pioneer-tv-range-and-iconic-nad-amplifier-have-been-inducted-into-the-what-hi-fi-golden-anniversary-hall-of-fame",
+          "label": "whathifi.com"
         }
       ]
     },
@@ -183,12 +179,12 @@
       "brand": "Marantz",
       "category": "Electronics",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. Marantz Model 70 review.",
       "sources": [
         {
-          "label": "whathifi.com",
-          "url": "https://www.whathifi.com/tv-home-cinema/av-receivers/what-hi-fi-awards-2026-sony-fends-off-denon-and-marantz-stands-firm-on-our-award-winning-avrs-list"
+          "url": "https://www.whathifi.com/au/tag/marantz",
+          "label": "whathifi.com"
         }
       ]
     },
@@ -196,12 +192,12 @@
       "brand": "Denon",
       "category": "Electronics",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. Denon AVR-A1H reviewed.",
       "sources": [
         {
-          "label": "blog.son-video.com",
-          "url": "https://blog.son-video.com/en/2026/11/denon-dp-500bt-a-bluetooth-turntable-that-prioritises-simplicity-and-precision/"
+          "url": "https://techandaudio.com/denon-avr-a1h-review/",
+          "label": "techandaudio.com"
         }
       ]
     },
@@ -209,12 +205,12 @@
       "brand": "Cambridge Audio",
       "category": "Electronics",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. What Hi-Fi? compares Cambridge Audio L/R S speakers.",
       "sources": [
         {
-          "label": "whathifi.com",
-          "url": "https://www.whathifi.com/speakers/hi-fi-speakers/cambridge-audio-brings-room-correction-to-its-l-r-x-and-l-r-m-speakers"
+          "url": "https://www.whathifi.com/au/tag/cambridge-audio",
+          "label": "whathifi.com"
         }
       ]
     },
@@ -222,12 +218,12 @@
       "brand": "Moon Audio",
       "category": "Electronics",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "The fixed coverage label is interpreted as MOON by Simaudio. Reviewed a dated retailer factory-tour account; this is not the unrelated retailer of the same name.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. Fixed label refers to MOON by Simaudio, not the unrelated cable retailer. MOON 341 integrated amplifier.",
       "sources": [
         {
-          "label": "pearlaudio.com",
-          "url": "https://pearlaudio.com/blogs/news/proudly-made-in-canada-a-factory-tour-of-simaudio"
+          "url": "https://vinylphilemag.com/news/simaudio-moon_341.php",
+          "label": "vinylphilemag.com"
         }
       ]
     },
@@ -235,12 +231,12 @@
       "brand": "Aurender",
       "category": "Electronics",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. N20 network transport.",
       "sources": [
         {
-          "label": "futureaudiophile.com",
-          "url": "https://futureaudiophile.com/aurender-n20-network-transport-reviewed/"
+          "url": "https://futureaudiophile.com/aurender-n20-network-transport-reviewed/",
+          "label": "futureaudiophile.com"
         }
       ]
     },
@@ -248,12 +244,12 @@
       "brand": "Linn",
       "category": "Electronics",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. A first listen to Linn’s 343.",
       "sources": [
         {
-          "label": "theaudiophileman.com",
-          "url": "https://theaudiophileman.com/hifi-news-7-november-2026-video/"
+          "url": "https://audiophilemusings.blogspot.com/2026/11/linn-343-first-listen-review.html",
+          "label": "audiophilemusings.blogspot.com"
         }
       ]
     },
@@ -261,12 +257,12 @@
       "brand": "Wilson Audio",
       "category": "High end",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched November coverage and reviewed the manufacturer's press-release index. Its listed entries have no verified publication dates; no precisely dated in-period development was established from those sources. This is not a claim of no news.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. Sabrina V reviewed.",
       "sources": [
         {
-          "label": "wilsonaudio.com",
-          "url": "https://wilsonaudio.com/press-releases"
+          "url": "https://www.the-soundlab.com/articles/wilson-audio-sabrina-v-review",
+          "label": "the-soundlab.com"
         }
       ]
     },
@@ -274,12 +270,12 @@
       "brand": "Gryphon Audio",
       "category": "High end",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Reviewed the show announcement, but article metadata and body dateline differ. Both dates are disclosed in the context item; publicationDate remains null.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. Helios and Hyperion at Capitol Audiofest.",
       "sources": [
         {
-          "label": "theabsolutesound.com",
-          "url": "https://www.theabsolutesound.com/articles/gryphon-and-command-performance-host-world-premieres-at-capitol-audiofest/"
+          "url": "https://www.theabsolutesound.com/articles/gryphon-and-command-performance-host-world-premieres-at-capitol-audiofest/",
+          "label": "theabsolutesound.com"
         }
       ]
     },
@@ -287,12 +283,12 @@
       "brand": "Dan D'Agostino",
       "category": "High end",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source page. The retained item is explicitly context, not a newly established product launch or a claim that no news exists.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. Momentum Z monoblock.",
       "sources": [
         {
-          "label": "whathifi.com",
-          "url": "https://www.whathifi.com/hi-fi/stereo-amplifiers/dan-dagostinos-anniversary-amp-promises-a-new-level-of-refinement-and-control"
+          "url": "https://www.whathifi.com/hi-fi/stereo-amplifiers/dan-dagostinos-anniversary-amp-promises-a-new-level-of-refinement-and-control",
+          "label": "whathifi.com"
         }
       ]
     },
@@ -300,12 +296,12 @@
       "brand": "Boulder",
       "category": "High end",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched current amplifier coverage and reviewed the manufacturer news index. The newest visible entry is dated 12 June 2026; no in-period announcement was verified from the reviewed pages. This is not an exhaustive no-news finding.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. Boulder 3060 power amplifier.",
       "sources": [
         {
-          "label": "boulderamp.com",
-          "url": "https://boulderamp.com/news-events/"
+          "url": "https://www.theaudiotailor.com.au/blogs/reviews/boulder-3060-stereo-power-amplifier-review-unrivalled-sonic-excellence",
+          "label": "theaudiotailor.com.au"
         }
       ]
     },
@@ -313,12 +309,12 @@
       "brand": "Magico",
       "category": "High end",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched November loudspeaker coverage and reviewed the manufacturer's news index, whose newest visible entry is A3 2027 PR dated 1 October 2026. Older index entries are not treated as new November announcements.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. Magico A3 press entry.",
       "sources": [
         {
-          "label": "magicoaudio.com",
-          "url": "https://www.magicoaudio.com/news"
+          "url": "https://www.magicoaudio.com/news",
+          "label": "magicoaudio.com"
         }
       ]
     },
@@ -326,12 +322,12 @@
       "brand": "Estelon",
       "category": "High end",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. Forza Ultra drive units.",
       "sources": [
         {
-          "label": "estelon.com",
-          "url": "https://estelon.com/forza-ultra-debut/"
+          "url": "https://estelon.com/forza-ultra-debut/",
+          "label": "estelon.com"
         }
       ]
     },
@@ -339,12 +335,12 @@
       "brand": "Marten",
       "category": "High end",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Dated coverage in the reporting window. Mingus Septet Statement Edition named an Editors’ Choice.",
       "sources": [
         {
-          "label": "marten.se",
-          "url": "https://www.marten.se/six-rooms-in-pariss-12th-arrondissement/"
+          "url": "https://www.marten.se/mingus-septet-statement-edition-is-stereophiles-editors-choice/",
+          "label": "marten.se"
         }
       ]
     },
@@ -352,12 +348,12 @@
       "brand": "YG Acoustics",
       "category": "High end",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. Vesper 3 demonstration announcement.",
       "sources": [
         {
-          "label": "hifilounge.co.uk",
-          "url": "https://hifilounge.co.uk/new-yg-vesper-3-speaker-rel-reference-no-35-no-36-subwoofer-launch-event-november-28th/"
+          "url": "https://hifilounge.co.uk/new-yg-vesper-3-speaker-rel-reference-no-35-no-36-subwoofer-launch-event-november-28th/",
+          "label": "hifilounge.co.uk"
         }
       ]
     },
@@ -365,20 +361,12 @@
       "brand": "Vivid Audio",
       "category": "High end",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Reviewed the current product page, an older review dated 15 October 2023, and a library listing for the December 2026 Stereophile issue released 10 November. The full magazine review/award text was unavailable in the listing, so no new award verdict is inferred. Undated manufacturer context is retained.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. GIYA G1 Spirit Cu architecture.",
       "sources": [
         {
-          "label": "Vivid Audio product documentation",
-          "url": "https://vividaudio.com/loudspeaker/giya-g1s-cu/"
-        },
-        {
-          "label": "SoundStage! Ultra older review",
-          "url": "https://www.soundstagenetwork.com/ultra/index.php/equipment-menu/1206-vivid-audio-giya-g3-series-2-loudspeaker"
-        },
-        {
-          "label": "Library magazine listing; full review unavailable",
-          "url": "https://upenn.overdrive.com/media/13834544"
+          "url": "https://vividaudio.com/loudspeaker/giya-g1s-cu/",
+          "label": "vividaudio.com"
         }
       ]
     },
@@ -386,446 +374,1086 @@
       "brand": "AudioQuest",
       "category": "Accessories",
       "status": "checked",
-      "checkedAt": "2026-11-15",
-      "note": "Searched this brand and reviewed the cited source pages. Dated announcements, reviews or editorial coverage are separated from older/undated context; foreign coverage does not confirm Australian availability.",
+      "checkedAt": "2026-12-01",
+      "note": "Background source checked; not presented as an in-period development. DragonFly Copper award coverage.",
       "sources": [
         {
-          "label": "audioquest.com",
-          "url": "https://www.audioquest.com/blogs/news-reviews/twittering-machines-gear-of-2026-dragonfly-copper"
+          "url": "https://www.audioquest.com/blogs/news-reviews/twittering-machines-gear-of-2026-dragonfly-copper",
+          "label": "audioquest.com"
         }
       ]
     }
   ],
   "items": [
     {
-      "id": "kef-xio-wireless-surround",
+      "id": "brand-kef",
       "brand": "KEF",
-      "title": "KEF describes XIO wireless-surround firmware update",
-      "summary": "KEF says the XIO update enables compatible rear speakers to receive surround channels wirelessly, using the KEF Connect app and a separately sold KW2 RX Receiver. Its announcement lists Coda W, LSX II and LSX II LT as compatible options. These are manufacturer statements, not independently tested results or confirmation of Australian stock.",
-      "implication": "Editorial suggestion: Build a compatibility-led surround demonstration and verify the receiver, firmware and supported speaker combination before proposing an upgrade.",
+      "title": "KEF LSX II LT featured as a compact streaming system",
+      "summary": "What Hi-Fi? featured the LSX II LT as a compact streaming system in its Black Friday coverage; this was buying advice, not a new product announcement.",
+      "implication": "Ask whether the listener wants a compact streaming system before proposing a demo.",
       "kind": "development",
-      "publicationDate": "2026-11-05",
-      "checkedAt": "2026-11-15",
+      "publicationDate": "2026-11-23",
+      "checkedAt": "2026-12-01",
       "sources": [
         {
-          "label": "international.kef.com",
-          "url": "https://international.kef.com/blogs/news/xio-new-wireless-surround-update"
+          "url": "https://www.whathifi.com/hi-fi/stereo-systems/want-hi-fi-sound-without-the-fuss-this-multi-talented-kef-streaming-system-is-the-perfect-place-to-start",
+          "label": "whathifi.com"
         }
       ]
     },
     {
-      "id": "kef-ls-luxe-design-feature",
-      "brand": "KEF",
-      "title": "KEF publishes LS LUXE design and connectivity feature",
-      "summary": "KEF's manufacturer feature describes LS LUXE with a 12th-generation 6.5-inch Uni-Q driver with MAT and Velocity Control Technology. It lists Wi-Fi, AirPlay, Bluetooth 5.3 and HDMI eARC. This is a dated product feature; it does not by itself establish an Australian launch date or local availability.",
-      "implication": "Editorial suggestion: Prepare a music-and-TV demonstration focused on connectivity and room presentation, without treating manufacturer performance language as an independent finding.",
-      "kind": "development",
-      "publicationDate": "2026-11-11",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "ap.kef.com",
-          "url": "https://ap.kef.com/blogs/news/the-art-of-sound-when-hifi-speakers-become-sculptural-objects"
-        }
-      ]
-    },
-    {
-      "id": "sonos-november-app-update",
+      "id": "brand-sonos",
       "brand": "Sonos",
-      "title": "Sonos announces app EQ-shortcut update",
-      "summary": "A Sonos staff post announces iOS version 91.01.11 and Android version 91.01.7, with sub and surround levels added to the EQ shortcut. The post is timestamped 9 November 2026 at 21:26 UTC; its heading calls this the 10 November update. The publicationDate retains the displayed UTC posting date, rather than replacing it with the heading date.",
-      "implication": "Editorial suggestion: Check the installed app version and relevant controls on demonstration systems before presenting the feature; a staff announcement is not proof that every device has received the rollout.",
+      "title": "Sonos Ace Ultra buying coverage",
+      "summary": "What Hi-Fi? assessed the Sonos Ace Ultra wireless headphones in its Black Friday buying coverage.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
       "kind": "development",
-      "publicationDate": "2026-11-09",
-      "checkedAt": "2026-11-15",
+      "publicationDate": "2026-11-24",
+      "checkedAt": "2026-12-01",
       "sources": [
         {
-          "label": "en.community.sonos.com",
-          "url": "https://en.community.sonos.com/product-updates/10th-nov-2026-new-sonos-app-player-updates-now-available-6935200"
+          "url": "https://www.whathifi.com/headphones/wireless-headphones/sonos-sophomore-wireless-headphones-are-a-big-improvement-but-are-they-worth-it-this-black-friday",
+          "label": "whathifi.com"
         }
       ]
     },
     {
-      "id": "bowers-px8-s2-sponsored-context",
+      "id": "brand-bowers-wilkins",
       "brand": "Bowers & Wilkins",
-      "title": "Px8 S2 sponsored coverage: product context",
-      "summary": "A CNN Underscored page sponsored by Bowers & Wilkins presents the Px8 S2 as over-ear noise-cancelling headphones. The page is advertising-led product coverage, not an independent review, and does not establish the model's original launch date.",
-      "implication": "Editorial suggestion: Distinguish sponsored claims from independent listening evidence when discussing headphone options.",
+      "title": "Bowers & Wilkins 800 Series Diamond D5 in 2026 roundup",
+      "summary": "Gear Patrol’s 2026 speaker roundup includes Bowers & Wilkins’ next-generation 800 Series Diamond D5 loudspeaker range.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "development",
+      "publicationDate": "2026-11-23",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.gearpatrol.com/audio/best-new-hi-fi-speakers-2026-november-update/",
+          "label": "gearpatrol.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-klipsch",
+      "brand": "Klipsch",
+      "title": "Klipsch Stratos headphones in the specialist press",
+      "summary": "HiFiTrends covered the Stratos HP-2 and HP-3 wired headphones, reporting a two-way coaxial driver array in both models.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "development",
+      "publicationDate": "2026-11-21",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://hifitrends.com/2026/11/21/klipsch-and-onkyo-celebrate-80-years-with-a-one-two-punch-for-personal-hi-fi-the-stratos-headphones-and-ha-70-amp-dac/",
+          "label": "hifitrends.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-focal",
+      "brand": "Focal",
+      "title": "A listener compares active monitors for a living room",
+      "summary": "One Audio Science Review poster asked about Focal Shape 65 versus Kali IN-8 V2 in a living-room system paired with WiiM Pro Plus. This is a configuration question from one poster.",
+      "implication": "Ask about listening distance and room placement before recommending a monitor.",
+      "kind": "development",
+      "publicationDate": "2026-11-16",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/living-room-active-setup-focal-shape-65-vs-kali-audio-in-8-v2-paired-with-wiim-pro-plus.74468/",
+          "label": "audiosciencereview.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-monitor-audio",
+      "brand": "Monitor Audio",
+      "title": "What Hi-Fi? covers Monitor Audio Bronze 50 7G speakers",
+      "summary": "What Hi-Fi? describes the Monitor Audio Bronze 50 7G standmount speakers as precise and controlled, with a clean, energetic sound.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "development",
+      "publicationDate": "2026-11-29",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.whathifi.com/speakers/hi-fi-speakers/hurry-monitor-audios-five-star-standmounts-have-plummeted-to-their-lowest-ever-price-this-black-friday",
+          "label": "whathifi.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-martin-logan",
+      "brand": "Martin Logan",
+      "title": "MartinLogan Motion XT speaker design",
+      "summary": "MartinLogan says its Motion XT speakers pair Nomex-reinforced Kevlar midrange drivers with its Gen2 Folded Motion XT Tweeter.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": null,
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.martinlogan.com/category/our-speakers",
+          "label": "martinlogan.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-jbl",
+      "brand": "JBL",
+      "title": "JBL 305P MK3 measurements published",
+      "summary": "An Audio Science Review forum reviewer reported a broadly neutral response with a slight upward tilt at higher frequencies for the 305P MK3. This describes the reviewer’s measurements, not buyer sentiment.",
+      "implication": "Compare monitor placement and listening distance before discussing the reviewer’s response curve.",
+      "kind": "development",
+      "publicationDate": "2026-11-23",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/jbl-305p-mk3-review.74617/",
+          "label": "audiosciencereview.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-arcam",
+      "brand": "Arcam",
+      "title": "What Hi-Fi? outlines Arcam A15+ features",
+      "summary": "What Hi-Fi? describes the Arcam A15+ as an 80-watt-per-channel stereo amplifier with HDMI eARC.",
+      "implication": "Ask whether TV audio over HDMI eARC is part of the intended system.",
+      "kind": "development",
+      "publicationDate": "2026-11-29",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.whathifi.com/hi-fi/stereo-amplifiers/both-of-arcams-award-winning-stereo-amplifiers-are-discounted-ahead-of-cyber-monday-but-which-should-you-pick",
+          "label": "whathifi.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-hegel",
+      "brand": "Hegel",
+      "title": "Hi-Fi News features Hegel H200",
+      "summary": "Hi-Fi News lists an 11-minute feature on Hegel’s H200 integrated amplifier, noting its focus on digital inputs and streaming.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": null,
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.zinio.com/au/publications/hi-fi-news/1303/issues/736592/articles",
+          "label": "zinio.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-eversolo",
+      "brand": "Eversolo",
+      "title": "Eversolo details forthcoming DAC-R8",
+      "summary": "StereoNET reports that Eversolo has detailed its forthcoming DAC-R8, featuring the company’s OriginR2R conversion architecture.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": "2026-11-14",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.stereonet.com/news/eversolo-dac-r8-brings-dual-r2r-design-to-hi-fi",
+          "label": "stereonet.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-wiim",
+      "brand": "WiiM",
+      "title": "Streamer and active monitors discussed together",
+      "summary": "One Audio Science Review poster asked about Focal Shape 65 versus Kali IN-8 V2 in a living-room system paired with WiiM Pro Plus. This is a configuration question from one poster.",
+      "implication": "Confirm source, level control and connections before demonstrating an active system.",
+      "kind": "development",
+      "publicationDate": "2026-11-16",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/living-room-active-setup-focal-shape-65-vs-kali-audio-in-8-v2-paired-with-wiim-pro-plus.74468/",
+          "label": "audiosciencereview.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-nad",
+      "brand": "NAD",
+      "title": "NAD 3020 enters What Hi-Fi?’s Hall of Fame",
+      "summary": "What Hi-Fi? inducted the NAD 3020 amplifier into its Golden Anniversary Hall of Fame. The distinction is retrospective, not a model launch.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "development",
+      "publicationDate": "2026-11-17",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.whathifi.com/av/a-legendary-pioneer-tv-range-and-iconic-nad-amplifier-have-been-inducted-into-the-what-hi-fi-golden-anniversary-hall-of-fame",
+          "label": "whathifi.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-marantz",
+      "brand": "Marantz",
+      "title": "Marantz Model 70 review",
+      "summary": "What Hi-Fi? says the Marantz Model 70 replaces an award-winning budget classic with fresh features, a new design and improved sound.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": null,
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.whathifi.com/au/tag/marantz",
+          "label": "whathifi.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-denon",
+      "brand": "Denon",
+      "title": "Denon AVR-A1H reviewed",
+      "summary": "Tech and Audio published a review of Denon’s flagship AVR-A1H receiver.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "development",
+      "publicationDate": "2026-11-20",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://techandaudio.com/denon-avr-a1h-review/",
+          "label": "techandaudio.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-cambridge-audio",
+      "brand": "Cambridge Audio",
+      "title": "What Hi-Fi? compares Cambridge Audio L/R S speakers",
+      "summary": "What Hi-Fi? compared Cambridge Audio’s L/R S with the Ruark Audio MR1 Mk3 as compact desktop speakers.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": null,
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.whathifi.com/au/tag/cambridge-audio",
+          "label": "whathifi.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-moon-audio",
+      "brand": "Moon Audio",
+      "title": "MOON 341 integrated amplifier",
+      "summary": "Vinylphile’s October announcement describes the MOON by Simaudio 341 integrated amplifier. A November site date is not the announcement date.",
+      "implication": "Distinguish the 341 from other MOON models when discussing amplification.",
+      "kind": "context",
+      "publicationDate": "2026-10-21",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://vinylphilemag.com/news/simaudio-moon_341.php",
+          "label": "vinylphilemag.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-aurender",
+      "brand": "Aurender",
+      "title": "N20 network transport",
+      "summary": "Future Audiophile describes the Aurender N20 as a network transport and music server.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": "2026-11-02",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://futureaudiophile.com/aurender-n20-network-transport-reviewed/",
+          "label": "futureaudiophile.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-linn",
+      "brand": "Linn",
+      "title": "A first listen to Linn’s 343",
+      "summary": "Audiophile Musings published a first-listen review of the Linn 343. Its assessment of the system is the author’s listening impression.",
+      "implication": "Use the first-listen article to ask which system features the listener would actually use.",
+      "kind": "development",
+      "publicationDate": "2026-11-23",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://audiophilemusings.blogspot.com/2026/11/linn-343-first-listen-review.html",
+          "label": "audiophilemusings.blogspot.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-wilson-audio",
+      "brand": "Wilson Audio",
+      "title": "Sabrina V reviewed",
+      "summary": "The Sound Lab published a review of Wilson Audio’s Sabrina V loudspeaker.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": "2026-11-06",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.the-soundlab.com/articles/wilson-audio-sabrina-v-review",
+          "label": "the-soundlab.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-gryphon-audio",
+      "brand": "Gryphon Audio",
+      "title": "Helios and Hyperion at Capitol Audiofest",
+      "summary": "A Gryphon announcement carried by The Absolute Sound describes its Helios dual-mono preamplifier and Hyperion Class-A power amplifier. Its November 13 dateline precedes this reporting period.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": null,
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.theabsolutesound.com/articles/gryphon-and-command-performance-host-world-premieres-at-capitol-audiofest/",
+          "label": "theabsolutesound.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-dan-d-agostino",
+      "brand": "Dan D'Agostino",
+      "title": "Momentum Z monoblock",
+      "summary": "What Hi-Fi? covered the Momentum Z monoblock power amplifier earlier in 2026.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": "2026-02-05",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.whathifi.com/hi-fi/stereo-amplifiers/dan-dagostinos-anniversary-amp-promises-a-new-level-of-refinement-and-control",
+          "label": "whathifi.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-boulder",
+      "brand": "Boulder",
+      "title": "Boulder 3060 power amplifier",
+      "summary": "The Audio Tailor’s review concerns Boulder’s 3060 stereo power amplifier.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": "2025-02-18",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.theaudiotailor.com.au/blogs/reviews/boulder-3060-stereo-power-amplifier-review-unrivalled-sonic-excellence",
+          "label": "theaudiotailor.com.au"
+        }
+      ]
+    },
+    {
+      "id": "brand-magico",
+      "brand": "Magico",
+      "title": "Magico A3 press entry",
+      "summary": "Magico lists an A3 2027 press entry in its news archive dated October 1, 2026.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": "2026-10-01",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.magicoaudio.com/news",
+          "label": "magicoaudio.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-estelon",
+      "brand": "Estelon",
+      "title": "Forza Ultra drive units",
+      "summary": "Estelon describes the Forza Ultra’s Accuton drivers, diamond tweeter and revised crossover. The cited demonstrations were in October.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": null,
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://estelon.com/forza-ultra-debut/",
+          "label": "estelon.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-marten",
+      "brand": "Marten",
+      "title": "Mingus Septet Statement Edition named an Editors’ Choice",
+      "summary": "Marten reports that Jim Austin selected the Mingus Septet Statement Edition for Stereophile’s 2026 Editors’ Choice awards. This is one editor’s pick, not a listener survey.",
+      "implication": "Use a familiar stereo recording to demonstrate image placement; invite the listener to judge the result.",
+      "kind": "development",
+      "publicationDate": "2026-11-25",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.marten.se/mingus-septet-statement-edition-is-stereophiles-editors-choice/",
+          "label": "marten.se"
+        }
+      ]
+    },
+    {
+      "id": "brand-yg-acoustics",
+      "brand": "YG Acoustics",
+      "title": "Vesper 3 demonstration announcement",
+      "summary": "Hi-Fi Lounge’s advance notice paired YG’s three-way Vesper 3 with REL Reference subwoofers for an advertised November 28 event. The notice is not confirmation that the event took place.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": "2026-11-09",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://hifilounge.co.uk/new-yg-vesper-3-speaker-rel-reference-no-35-no-36-subwoofer-launch-event-november-28th/",
+          "label": "hifilounge.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "brand-vivid-audio",
+      "brand": "Vivid Audio",
+      "title": "GIYA G1 Spirit Cu architecture",
+      "summary": "Vivid Audio describes the GIYA G1 Spirit Cu as a four-way, five-driver loudspeaker.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
+      "kind": "context",
+      "publicationDate": null,
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://vividaudio.com/loudspeaker/giya-g1s-cu/",
+          "label": "vividaudio.com"
+        }
+      ]
+    },
+    {
+      "id": "brand-audioquest",
+      "brand": "AudioQuest",
+      "title": "DragonFly Copper award coverage",
+      "summary": "AudioQuest reports an editorial accolade from Twittering Machines for its DragonFly Copper USB DAC.",
+      "implication": "Use as a reference if the model comes up; confirm relevance and local specifications before making a recommendation.",
       "kind": "context",
       "publicationDate": "2026-11-05",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": [
         {
-          "label": "cnn.com",
-          "url": "https://www.cnn.com/cnn-underscored/electronics/bowers-wilkins-headphones-2026-11-05"
+          "url": "https://www.audioquest.com/blogs/news-reviews/twittering-machines-gear-of-2026-dragonfly-copper",
+          "label": "audioquest.com"
         }
       ]
     },
     {
-      "id": "klipsch-stratos-headphones",
-      "brand": "Klipsch",
-      "title": "What Hi-Fi? reports Stratos HP-2 and HP-3",
-      "summary": "What Hi-Fi? reports the closed-back Stratos HP-2 and semi-open-backed HP-3 wired headphones, both with two-way coaxial driver arrays and detachable 3.5mm and 4.4mm balanced cables. The article describes US availability as scheduled for December 2026, not as a confirmed Australian release.",
-      "implication": "Editorial suggestion: Discuss open-versus-closed design and connection requirements; verify Australian distribution and timing before making an availability promise.",
-      "kind": "development",
-      "publicationDate": "2026-11-13",
-      "checkedAt": "2026-11-15",
+      "id": "panel-title-8b1c8427322bb17c2e3ac3efcb4c846e",
+      "brand": "KEF",
+      "title": "Perlisten S4S vs KEF-CI3160RLM-THX",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "sources": [
         {
-          "label": "whathifi.com",
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/perlisten-s4s-vs-kef-ci3160rlm-thx.74711/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-a995538414fb0f8029861af99c063d2f",
+      "brand": "JBL",
+      "title": "JBL Cove M1",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-25",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "wh-reviews",
+          "url": "https://www.whathifi.com/speakers/wireless-speakers/jbl-cove-m1"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-5df071b9381152692f105584a489221c",
+      "brand": "KEF",
+      "title": "Want hi-fi sound without the fuss? This multi-talented KEF streaming system is the perfect place to start this Black Friday",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-23",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "wh-news",
+          "url": "https://www.whathifi.com/hi-fi/stereo-systems/want-hi-fi-sound-without-the-fuss-this-multi-talented-kef-streaming-system-is-the-perfect-place-to-start"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-13ecaff91730cbdc3ed6dc32b7ee322c",
+      "brand": "JBL",
+      "title": "JBL 305P MK3 Review",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-23",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/jbl-305p-mk3-review.74617/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-7e45697ab5105df154f6e6660cf88bab",
+      "brand": "KEF",
+      "title": "KEF Global actually fixed my two dead LSX II pairs (Ukraine, 2+ years of mess)",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-18",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/kef-global-actually-fixed-my-two-dead-lsx-ii-pairs-ukraine-2-years-of-mess.74506/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-a294cfb529057bd21a123fa6256314bb",
+      "brand": "NAD",
+      "title": "A legendary Pioneer TV range and iconic NAD amplifier have been inducted into the What Hi-Fi? Golden Anniversary Hall of Fame",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-17",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "wh-news",
+          "url": "https://www.whathifi.com/av/a-legendary-pioneer-tv-range-and-iconic-nad-amplifier-have-been-inducted-into-the-what-hi-fi-golden-anniversary-hall-of-fame"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-a913eaa221c451c70da7b2eb3ea14150",
+      "brand": "KEF",
+      "title": "Revel f206 or KEF 203/2?",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-17",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/revel-f206-or-kef-203-2.74472/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-8fc42ecfce63511876f0d5c81a1af637",
+      "brand": "Focal | WiiM",
+      "title": "Living room active setup: Focal Shape 65 vs. Kali Audio IN-8 V2 (paired with WiiM Pro Plus)?",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-17",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/living-room-active-setup-focal-shape-65-vs-kali-audio-in-8-v2-paired-with-wiim-pro-plus.74468/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-e5934f46885c2ae61e19389ce903a219",
+      "brand": "Klipsch",
+      "title": "Klipsch promises stratospheric sound and sky-high comfort from its latest duo of high-end wired headphones",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-14",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "wh-news",
           "url": "https://www.whathifi.com/headphones/wired-headphones/klipsch-promises-stratospheric-sound-and-sky-high-comfort-from-its-latest-duo-of-high-end-wired-headphones"
         }
       ]
     },
     {
-      "id": "focal-theva-range-context",
-      "brand": "Focal",
-      "title": "Theva range receives fresh shopping coverage",
-      "summary": "Gear Patrol's affiliate-linked shopping article describes the Theva range as introduced in 2023 and comprising six models for stereo or home-theatre configurations. This is coverage of an existing range, not evidence of a new November product launch. Overseas promotional prices are not reproduced or treated as Australian offers.",
-      "implication": "Editorial suggestion: Use the range structure for system-planning conversations, not as evidence of Australian discounting or measured price sensitivity.",
-      "kind": "context",
-      "publicationDate": "2026-11-06",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "gearpatrol.com",
-          "url": "https://www.gearpatrol.com/audio/focal-theva-loudspeakers-november-2026-sale/"
-        }
-      ]
-    },
-    {
-      "id": "monitor-audio-gift-guide",
-      "brand": "Monitor Audio",
-      "title": "Monitor Audio publishes Christmas gift guide",
-      "summary": "Monitor Audio published a 2026 Christmas gift guide aimed at movie lovers, music enthusiasts and people interested in interiors. The verified article text supplies a seasonal editorial theme, not a new product specification or independent review.",
-      "implication": "Editorial suggestion: Organise public-facing demonstration ideas by music, movies and room design; do not infer purchase intent from a gift guide.",
-      "kind": "development",
-      "publicationDate": "2026-11-06",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "monitoraudio.com",
-          "url": "https://www.monitoraudio.com/en/stories/christmas-gift-guide-2026/"
-        }
-      ]
-    },
-    {
-      "id": "martinlogan-range-context",
-      "brand": "Martin Logan",
-      "title": "MartinLogan product-family context",
-      "summary": "MartinLogan's manufacturer category page groups its speakers into families including Masterpiece, ElectroMotion, Motion XT, Motion, Motion Discrete Cinema and Motion Foundation. It describes Motion Discrete Cinema as including soundbars and LCR speakers. No article publication date is displayed, so these are undated range facts, not November announcements.",
-      "implication": "Editorial suggestion: Clarify speaker format and installation requirements before drawing up a comparison.",
-      "kind": "context",
-      "publicationDate": null,
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "martinlogan.com",
-          "url": "https://www.martinlogan.com/category/our-speakers"
-        }
-      ]
-    },
-    {
-      "id": "jbl-3-series-mkiii",
+      "id": "panel-title-b2a9b8b613417ee928d3e066910d4c16",
       "brand": "JBL",
-      "title": "JBL Professional announces 3 Series MkIII",
-      "summary": "JBL Professional announced the 305P MkIII, 306P MkIII and 308P MkIII powered studio monitors and the 310S MkIII powered subwoofer. Its release states that the full-range monitors offer four one-touch room controls with 81 corrective EQ combinations. These are manufacturer specifications for a professional-audio range, not independent performance measurements.",
-      "implication": "Editorial suggestion: Keep studio-monitor use cases separate from living-room hi-fi recommendations and confirm Australian supply rather than assuming a regional announcement guarantees local stock.",
-      "kind": "development",
-      "publicationDate": "2026-11-02",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "jblpro.com",
-          "url": "https://jblpro.com/en-US/news/jbl-professional-introduces-3-series-mkiii-powered-studio-monitors-and-subwoofer"
-        }
-      ]
-    },
-    {
-      "id": "arcam-cd-awards",
-      "brand": "Arcam",
-      "title": "Arcam CD5 and CD25 receive What Hi-Fi? awards coverage",
-      "summary": "What Hi-Fi?'s CD-player awards article identifies the Arcam CD5 and CD25 as award winners. The awards are that publication's editorial judgments, not measured Australian demand or market share.",
-      "implication": "Editorial suggestion: Use the attributed awards as an invitation to compare CD playback in a demonstration, not as proof of universal superiority.",
-      "kind": "development",
-      "publicationDate": "2026-11-11",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "whathifi.com",
-          "url": "https://www.whathifi.com/hi-fi/cd-players/what-hi-fi-awards-2026-four-superb-cd-players-with-outstanding-sound-quality-send-us-into-a-spin"
-        }
-      ]
-    },
-    {
-      "id": "hegel-buying-guide-context",
-      "brand": "Hegel",
-      "title": "Hegel amplifier comparison: retailer context",
-      "summary": "A Noteworthy Audio retailer buying guide compares Hegel integrated amplifiers and describes the H150 as combining streaming, a DAC, a moving-magnet phono input and a headphone output. This is retailer-authored selection guidance, not an independent measurement or evidence of a new November launch.",
-      "implication": "Editorial suggestion: Use a source-and-input checklist to qualify an amplifier comparison, and confirm specifications against the selected model before recommending it.",
+      "title": "JBL Bar 1300MK2",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
       "kind": "context",
-      "publicationDate": "2026-11-05",
-      "checkedAt": "2026-11-15",
+      "publicationDate": "2026-11-13",
+      "checkedAt": "2026-12-01",
       "sources": [
         {
-          "label": "noteworthyaudio.com",
-          "url": "https://www.noteworthyaudio.com/blogs/news/hegel-amplifiers-compared"
+          "label": "wh-reviews",
+          "url": "https://www.whathifi.com/tv-home-cinema/soundbars/jbl-bar-1300mk2-soundbar"
         }
       ]
     },
     {
-      "id": "eversolo-japan-distribution",
-      "brand": "Eversolo",
-      "title": "Eversolo announces Japanese distribution partnership",
-      "summary": "Eversolo's manufacturer blog announces a partnership with Emilai for imports, distribution and after-sales support in Japan, effective 1 November 2026. The article displays 6/11/2026, its URL is in the November archive and its publication metadata gives 6 November. This is a Japan-specific distribution development; it says nothing about Australian distribution changes.",
-      "implication": "Editorial suggestion: Treat the announcement as overseas brand context only; do not infer Australian channel, warranty or stock changes.",
-      "kind": "development",
-      "publicationDate": "2026-11-06",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "blog.eversolo.com",
-          "url": "https://blog.eversolo.com/2026/11/eversolo-announces-new-distribution-partnership-with-emilai-in-japan/"
-        }
-      ]
-    },
-    {
-      "id": "wiim-home-3613",
-      "brand": "WiiM",
-      "title": "WiiM Home 3.6.13 release notes",
-      "summary": "WiiM's release notes date version 3.6.13 to 7 November 2026. Listed changes include RoomFit timing alignment for WiiM Bar and WiiM Sub Pro, a High Quality section in WiiM Radio, and landscape Now Playing on iPad. The release notes say support for more products will roll out gradually; the page's 9 November modification date is not substituted for the release date.",
-      "implication": "Editorial suggestion: Check exact model and app-version compatibility before demonstrating RoomFit or promising support on another WiiM product.",
-      "kind": "development",
-      "publicationDate": "2026-11-07",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "faq.wiimhome.com",
-          "url": "https://faq.wiimhome.com/en/support/solutions/articles/72000639189-wiim-home-app-release-notes"
-        }
-      ]
-    },
-    {
-      "id": "nad-c569-feature",
-      "brand": "NAD",
-      "title": "NAD publishes C 569 CD-player feature",
-      "summary": "NAD's C 569 article lists an ESS Sabre DAC, QRONO d2a technology, CD-Text support and analogue and digital outputs. The displayed posting date is 12 November 2026; extraction metadata instead says 11 November, so the explicitly displayed article date is retained. This manufacturer feature is not independent proof of its claimed sound-quality benefits or an original launch date.",
-      "implication": "Editorial suggestion: Build a CD-listening demonstration around operation and system connections, keeping manufacturer technology claims clearly attributed.",
-      "kind": "development",
-      "publicationDate": "2026-11-12",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "nadelectronics.com",
-          "url": "https://nadelectronics.com/blogs/news/the-pleasure-of-listening-to-cds-with-the-nad-c-569"
-        }
-      ]
-    },
-    {
-      "id": "marantz-cinema30-award",
-      "brand": "Marantz",
-      "title": "Cinema 30 retains What Hi-Fi? awards recognition",
-      "summary": "What Hi-Fi?'s home-cinema amplifier awards article identifies the Marantz Cinema 30 as a returning award winner for a third year. Its sound-quality assessments are the publication's opinions; the article is not a new-model announcement.",
-      "implication": "Editorial suggestion: Use the attributed award to support a home-cinema audition and confirm the intended speaker layout and installation requirements.",
-      "kind": "development",
-      "publicationDate": "2026-11-06",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "whathifi.com",
-          "url": "https://www.whathifi.com/tv-home-cinema/av-receivers/what-hi-fi-awards-2026-sony-fends-off-denon-and-marantz-stands-firm-on-our-award-winning-avrs-list"
-        }
-      ]
-    },
-    {
-      "id": "denon-dp500bt-coverage",
-      "brand": "Denon",
-      "title": "Son-Vidéo reports DP-500BT turntable features",
-      "summary": "Son-Vidéo's article describes the Denon DP-500BT as a belt-driven turntable with a switchable built-in phono preamp, Bluetooth and semi-automatic end-of-side tonearm lift and stop. These are product details reported by a retail publication, not independent performance measurements or confirmation of Australian availability.",
-      "implication": "Editorial suggestion: Explain the wired-phono and Bluetooth connection paths and the semi-automatic operation before recommending a system configuration.",
-      "kind": "development",
-      "publicationDate": "2026-11-10",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "blog.son-video.com",
-          "url": "https://blog.son-video.com/en/2026/11/denon-dp-500bt-a-bluetooth-turntable-that-prioritises-simplicity-and-precision/"
-        }
-      ]
-    },
-    {
-      "id": "cambridge-roommagic-update",
+      "id": "panel-title-0e2377a4f02f7e1a5910460b723c208a",
       "brand": "Cambridge Audio",
-      "title": "RoomMagic announced for L/R X and L/R M",
-      "summary": "What Hi-Fi? reports Cambridge Audio's RoomMagic automatic room-correction feature for the L/R X and L/R M active speakers, delivered through a free StreamMagic app update. The article describes phone or tablet microphone measurements and correction targeted at low frequencies. It does not establish compatibility with every L/R model.",
-      "implication": "Editorial suggestion: Prepare a before-and-after room-correction demonstration on a confirmed supported model and verify the update is installed.",
-      "kind": "development",
+      "title": "Cambridge Audio brings room correction technology to its L/R active speakers",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
       "publicationDate": "2026-11-11",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": [
         {
-          "label": "whathifi.com",
+          "label": "wh-news",
           "url": "https://www.whathifi.com/speakers/hi-fi-speakers/cambridge-audio-brings-room-correction-to-its-l-r-x-and-l-r-m-speakers"
         }
       ]
     },
     {
-      "id": "moon-factory-tour",
-      "brand": "Moon Audio",
-      "title": "New retailer account of MOON manufacturing",
-      "summary": "Pearl Audio published a factory-tour account describing MOON electronics being assembled in-house at Simaudio in Boucherville, Quebec, using manual work and automated circuit-board equipment. The account also describes testing and quality control. It is a retailer's report, not an independent manufacturing audit; the fixed feed label Moon Audio refers to MOON by Simaudio.",
-      "implication": "Editorial suggestion: Use attributed manufacturing and serviceability questions in a brand discussion, without turning a tour account into an audited quality claim.",
-      "kind": "development",
+      "id": "panel-title-3d35feda6308e3e058a661fb41986b2f",
+      "brand": "Klipsch",
+      "title": "Something Strange is Happening at Klipsch",
+      "summary": "YouTube",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
       "publicationDate": "2026-11-10",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": [
         {
-          "label": "pearlaudio.com",
-          "url": "https://pearlaudio.com/blogs/news/proudly-made-in-canada-a-factory-tour-of-simaudio"
+          "label": "cheap",
+          "url": "https://www.youtube.com/watch?v=7IWP3AgSQ-c"
         }
       ]
     },
     {
-      "id": "aurender-n20-review",
-      "brand": "Aurender",
-      "title": "Future Audiophile publishes N20 review",
-      "summary": "Future Audiophile published an Aurender N20 review describing a network transport and music server without a built-in DAC or analogue outputs. The review notes two user-installable drive bays and a word-clock input. Listening impressions are the reviewer's subjective assessments; this is a new review of a product, not proof of a new launch.",
-      "implication": "Editorial suggestion: Explain the need for an external DAC and distinguish a digital transport from an all-in-one streamer.",
-      "kind": "development",
-      "publicationDate": "2026-11-02",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "futureaudiophile.com",
-          "url": "https://futureaudiophile.com/aurender-n20-network-transport-reviewed/"
-        }
-      ]
-    },
-    {
-      "id": "linn-343-news-feature",
-      "brand": "Linn",
-      "title": "Linn 343 appears in dated audio-news feature",
-      "summary": "The Audiophile Man's 7 November video-news page identifies Linn's 343 speakers among the launches it covers. The accessible page does not provide technical specifications or a verified Australian availability schedule, so neither is inferred.",
-      "implication": "Editorial suggestion: Use the coverage as a research lead and obtain model documentation and Australian timing before giving detailed product advice.",
-      "kind": "development",
-      "publicationDate": "2026-11-07",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "theaudiophileman.com",
-          "url": "https://theaudiophileman.com/hifi-news-7-november-2026-video/"
-        }
-      ]
-    },
-    {
-      "id": "gryphon-capitol-announcement-context",
-      "brand": "Gryphon Audio",
-      "title": "Helios and Hyperion show announcement: date conflict retained",
-      "summary": "The Absolute Sound carries a Gryphon announcement describing a North American show debut for products including the Helios preamplifier and Hyperion Class-A power amplifier. Page metadata gives 6 November 2026 while the announcement body is datelined 13 November 2026. Because the article publication date is unresolved, this is context with publicationDate null, not a precisely dated development or confirmation the demonstration occurred.",
-      "implication": "Editorial suggestion: Track the announced components and seek direct product documentation; do not infer Australian availability from a North American show notice.",
+      "id": "panel-title-b00aa267f609e48be625501fac86e790",
+      "brand": "Klipsch",
+      "title": "Give me 12 Minutes-I'll Change Your Mind about Klipsch",
+      "summary": "YouTube",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
       "kind": "context",
-      "publicationDate": null,
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "theabsolutesound.com",
-          "url": "https://www.theabsolutesound.com/articles/gryphon-and-command-performance-host-world-premieres-at-capitol-audiofest/"
-        }
-      ]
-    },
-    {
-      "id": "dagostino-momentum-z-context",
-      "brand": "Dan D'Agostino",
-      "title": "Momentum Z announcement retained as February context",
-      "summary": "What Hi-Fi?'s February article describes the Momentum Z monoblock amplifier with a Kinetic Drive Regulator power supply and Ethernet access to performance data. The article is dated 5 February 2026, not this reporting period, and its performance descriptions are manufacturer claims rather than independent tests.",
-      "implication": "Editorial suggestion: Use it only as background when discussing amplifier design; do not present it as a November launch.",
-      "kind": "context",
-      "publicationDate": "2026-02-05",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "whathifi.com",
-          "url": "https://www.whathifi.com/hi-fi/stereo-amplifiers/dan-dagostinos-anniversary-amp-promises-a-new-level-of-refinement-and-control"
-        }
-      ]
-    },
-    {
-      "id": "estelon-forza-ultra-show-report",
-      "brand": "Estelon",
-      "title": "Estelon publishes retrospective Forza Ultra debut report",
-      "summary": "Estelon's 3 November article reports Forza Ultra presentations at the Dutch Audio Event on 10–11 October, Warsaw on 23–25 October and Luxembourg on 24–25 October 2026. It describes new Accuton drivers, a redesigned crossover and Stillpoints Ultra SS V2 isolation. This is a November manufacturer report about October events, not a claim that the debut took place in November.",
-      "implication": "Editorial suggestion: Use the dated report for design discussion while keeping event dates and publication dates distinct.",
-      "kind": "development",
-      "publicationDate": "2026-11-03",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "estelon.com",
-          "url": "https://estelon.com/forza-ultra-debut/"
-        }
-      ]
-    },
-    {
-      "id": "marten-listening-profile",
-      "brand": "Marten",
-      "title": "Marten profile discusses demonstration practice",
-      "summary": "Marten's published listening-room profile describes using listeners' own recordings and considering room layout and placement during loudspeaker demonstrations. These are practices reported in a manufacturer-published profile, not evidence of sales outcomes or measured customer preferences.",
-      "implication": "Editorial suggestion: Invite listeners to bring familiar recordings and make room setup explicit during demonstrations.",
-      "kind": "development",
-      "publicationDate": "2026-11-13",
-      "checkedAt": "2026-11-15",
-      "sources": [
-        {
-          "label": "marten.se",
-          "url": "https://www.marten.se/six-rooms-in-pariss-12th-arrondissement/"
-        }
-      ]
-    },
-    {
-      "id": "yg-vesper-future-event",
-      "brand": "YG Acoustics",
-      "title": "Dated UK notice schedules Vesper 3 demonstration",
-      "summary": "A HiFi Lounge article published on 9 November announces a Vesper 3 demonstration for 28 November 2026. The notice is prospective UK retailer coverage: it is not evidence the event has occurred, a global launch date, or an Australian availability statement. Performance expectations in the article are promotional opinions.",
-      "implication": "Editorial suggestion: Use the notice as a product-research lead and verify local specifications and availability independently before offering an audition.",
-      "kind": "development",
       "publicationDate": "2026-11-09",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": [
         {
-          "label": "hifilounge.co.uk",
-          "url": "https://hifilounge.co.uk/new-yg-vesper-3-speaker-rel-reference-no-35-no-36-subwoofer-launch-event-november-28th/"
+          "label": "cheap",
+          "url": "https://www.youtube.com/watch?v=KtCignic4qU"
         }
       ]
     },
     {
-      "id": "vivid-giya-cu-context",
-      "brand": "Vivid Audio",
-      "title": "GIYA G1 Spirit Cu manufacturer context",
-      "summary": "Vivid Audio's product page specifies the GIYA G1 Spirit Cu as a four-way, five-driver loudspeaker with a glass-reinforced, balsa-cored sandwich-composite cabinet. The visible product page has no explicit article date; extraction metadata alone is not treated as a launch date. Manufacturer specifications are not independent listening findings.",
-      "implication": "Editorial suggestion: Discuss cabinet construction and system format using manufacturer documentation, without describing an undated page as a new announcement.",
+      "id": "panel-title-24dc0953b48d9c7dae7933a5e92f6a3c",
+      "brand": "Marantz | Denon",
+      "title": "What Hi-Fi? Awards 2026: Sony fends off Denon, and Marantz stands firm on our Award-winning AVRs list",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
       "kind": "context",
-      "publicationDate": null,
-      "checkedAt": "2026-11-15",
+      "publicationDate": "2026-11-06",
+      "checkedAt": "2026-12-01",
       "sources": [
         {
-          "label": "Vivid Audio product documentation",
-          "url": "https://vividaudio.com/loudspeaker/giya-g1s-cu/"
+          "label": "wh-news",
+          "url": "https://www.whathifi.com/tv-home-cinema/av-receivers/what-hi-fi-awards-2026-sony-fends-off-denon-and-marantz-stands-firm-on-our-award-winning-avrs-list"
         }
       ]
     },
     {
-      "id": "audioquest-dragonfly-recognition",
-      "brand": "AudioQuest",
-      "title": "AudioQuest reports DragonFly Copper recognition",
-      "summary": "AudioQuest's post says DragonFly Copper appears among Twittering Machines' Favorite Gear of 2026. This is the manufacturer's account of editorial recognition, not the independently inspected award list or a measured market-wide rating.",
-      "implication": "Editorial suggestion: Attribute the recognition to the manufacturer report and use it as an invitation to listen rather than a comparative performance guarantee.",
-      "kind": "development",
-      "publicationDate": "2026-11-05",
-      "checkedAt": "2026-11-15",
+      "id": "panel-title-7cc54d11febcbc09908f2c176fc324ee",
+      "brand": "KEF",
+      "title": "Dali, KEF and Fyne Audio add new blood to the standmount speakers category at the What Hi-Fi? Awards 2026",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-06",
+      "checkedAt": "2026-12-01",
       "sources": [
         {
-          "label": "audioquest.com",
-          "url": "https://www.audioquest.com/blogs/news-reviews/twittering-machines-gear-of-2026-dragonfly-copper"
+          "label": "wh-news",
+          "url": "https://www.whathifi.com/speakers/hi-fi-speakers/dali-kef-and-fyne-audio-add-new-blood-to-the-standmount-speakers-category-at-the-what-hi-fi-awards-2026"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-60e499294b9a03d1251953192edf1668",
+      "brand": "KEF",
+      "title": "How good can a home spinorama in a tight space be, compared to Klippel? — KEF R3 study",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-06",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/how-good-can-a-home-spinorama-in-a-tight-space-be-compared-to-klippel-%E2%80%94-kef-r3-study.74303/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-ba837699f9f2f169312999db8c7e0199",
+      "brand": "KEF",
+      "title": "How good can a home spino-rama (CTA-2034) in a tight space be, compared to Klippel? — KEF R3 study",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-06",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/how-good-can-a-home-spino-rama-cta-2034-in-a-tight-space-be-compared-to-klippel-%E2%80%94-kef-r3-study.74303/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-af788b54da31a8657167c9800cdb2a9f",
+      "brand": "KEF",
+      "title": "KEF has just added this long-awaited feature to its Award-winning Dolby Atmos soundbar",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-05",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "wh-news",
+          "url": "https://www.whathifi.com/tv-home-cinema/soundbars/kef-has-just-added-this-long-awaited-feature-to-its-award-winning-dolby-atmos-soundbar"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-c33721c7d08751b3a7423f6c7bdd6aaa",
+      "brand": "KEF",
+      "title": "KEF dominates the speaker systems category in the What Hi-Fi? Awards 2026",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-05",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "wh-news",
+          "url": "https://www.whathifi.com/hi-fi/stereo-systems/kef-dominates-the-speaker-systems-category-in-the-what-hi-fi-awards-2026"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-3f0f89e1282b370de760800e15407d69",
+      "brand": "WiiM",
+      "title": "WiiM Sound Lite Speaker Review",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-11-02",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/wiim-sound-lite-speaker-review.74221/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-a01a9250561f1208bc8aad74e3fd28fe",
+      "brand": "JBL",
+      "title": "Do the JBL 306P MKII have better vertical directivity than the Kali LP-6 Second Wave?",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-10-29",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/do-the-jbl-306p-mkii-have-better-vertical-directivity-than-the-kali-lp-6-second-wave.74143/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-626364880ef0f7eff0f89623748e09a5",
+      "brand": "JBL",
+      "title": "New JBL L150 whitepaper",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-10-25",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/new-jbl-l150-whitepaper.74082/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-7e999de471ba954a17778013f0bf54b8",
+      "brand": "Bowers & Wilkins",
+      "title": "Bowers & Wilkins for Aston Martin DBX S (2026)",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-10-17",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "wh-reviews",
+          "url": "https://www.whathifi.com/hi-fi/bowers-and-wilkins-for-aston-martin-dbx-s-2026"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-b5924f750423a8ce6ad4c58874aff705",
+      "brand": "JBL",
+      "title": "JBL Cove X1",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-10-16",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "wh-reviews",
+          "url": "https://www.whathifi.com/speakers/wireless-speakers/jbl-cove-x1"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-79dba14e07e59f38a305e1047ab0f728",
+      "brand": "Arcam",
+      "title": "Arcam CD25",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-10-13",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "wh-reviews",
+          "url": "https://www.whathifi.com/hi-fi/cd-players/arcam-cd25"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-ad5dc739c62e3e8446e953f680d6be5d",
+      "brand": "AudioQuest",
+      "title": "Why the AudioQuest DragonFly Copper belongs on your streamer, not your phone",
+      "summary": "YouTube",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-10-07",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "darko",
+          "url": "https://www.youtube.com/watch?v=ZTIZ9cPSYs8"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-a08bfc88f9d7a740c3dd67349bd80375",
+      "brand": "Monitor Audio",
+      "title": "Monitor Audio Silver 100 Speakers Are Now 3-Way",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-10-07",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/monitor-audio-silver-100-speakers-are-now-3-way.73798/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-b5ff6884fe8e35a34ec7045557fbb04a",
+      "brand": "Focal",
+      "title": "GoldenEar Triton Reference vs Focal Sopra No2 : real upgrade or side-grade?",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-10-01",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/goldenear-triton-reference-vs-focal-sopra-no2-real-upgrade-or-side-grade.73694/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-aa5b9aafba98c4708236f2a573f2b2e2",
+      "brand": "AudioQuest",
+      "title": "AudioQuest DragonFly Copper",
+      "summary": "Specialist press",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-09-28",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "wh-reviews",
+          "url": "https://www.whathifi.com/hi-fi/dacs/audioquest-dragonfly-copper"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-0476e36a92128e5e97e37bcbe72d42dc",
+      "brand": "KEF",
+      "title": "Moving from Dutch & Dutch 8c for More SPL: Perlisten S7t Black Edition vs. KEF Blade 2 Meta?",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-09-26",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/moving-from-dutch-dutch-8c-for-more-spl-perlisten-s7t-black-edition-vs-kef-blade-2-meta.73621/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-5833b2910a8569003d2386958421a18e",
+      "brand": "Focal",
+      "title": "Desktop speakers, downsizing Focal Aria 906 and thinking of near field monitors",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-09-19",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/desktop-speakers-downsizing-focal-aria-906-and-thinking-of-near-field-monitors.73460/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-4e376fd1743c8c9addf105b07f6bb02e",
+      "brand": "JBL",
+      "title": "Looks like we have a new JBL LSR305 MKIII",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-09-17",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/looks-like-we-have-a-new-jbl-lsr305-mkiii.73419/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-4decdfe2379e3f78a4d2301ae1d9529a",
+      "brand": "Klipsch",
+      "title": "Don't Buy The Klipsch The Sevens II Before Watching This",
+      "summary": "YouTube",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-09-16",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "erins",
+          "url": "https://www.youtube.com/watch?v=3BZrSNLC5Ic"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-78807a00139e60ba03d0d6c5be896b45",
+      "brand": "Martin Logan",
+      "title": "Measurement error Martin Logan ?",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-09-16",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/measurement-error-martin-logan.73385/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-a65b0f55a48306c8dea4bdb8aa602a87",
+      "brand": "KEF",
+      "title": "KEF LS50 Metas - dips around 3 & 6 kHz on both speakers - fault or am I measuring wrong?",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-09-15",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/kef-ls50-metas-dips-around-3-6-khz-on-both-speakers-fault-or-am-i-measuring-wrong.73364/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-c13845464f73cc9242d87e9ee8871ab1",
+      "brand": "JBL",
+      "title": "JBL 3-Series MK3 monitors",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-09-13",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/jbl-3-series-mk3-monitors.73334/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-9c951429b4ccb74f6ceb087f171d0adb",
+      "brand": "KEF",
+      "title": "KEF R6 Meta, a great near field Monitor? Basic Measurements, Review, and Listening",
+      "summary": "Forums",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-09-09",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "asr-speakers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/kef-r6-meta-a-great-near-field-monitor-basic-measurements-review-and-listening.73235/"
+        }
+      ]
+    },
+    {
+      "id": "panel-title-0becec32dc376b75138dd406204ebd5e",
+      "brand": "Cambridge Audio",
+      "title": "Cambridge Audio LRS & LRX Review | Everything You Need To Know",
+      "summary": "YouTube",
+      "implication": "Observed title in the public source panel; not a sales or demand measure.",
+      "kind": "context",
+      "publicationDate": "2026-09-08",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        {
+          "label": "erins",
+          "url": "https://www.youtube.com/watch?v=wSJO-lAu-Xg"
         }
       ]
     }
@@ -834,175 +1462,221 @@
     {
       "id": "metric-0",
       "name": "RBA cash rate",
-      "note": "Unavailable for publication: finance snapshot and history were queried, but the returned data did not establish both a dated official release and a release-level source URL. History was restricted through 14 November; later-dated snapshot reference periods were excluded. No value or direction-of-change claim is published.",
+      "note": "Australian finance snapshot and date-bounded history reviewed. No independently verified publication date and release-level source URL for this reading; reference dates are not release dates. No new figure published.",
       "value": null,
-      "period": "Not verified for publication for 1–14 November 2026",
+      "period": "15–30 November 2026 (Sydney)",
       "publishedAt": null,
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": []
     },
     {
       "id": "metric-1",
       "name": "Australian CPI",
-      "note": "Unavailable for publication: finance snapshot and history were queried, but the returned data did not establish both a dated official release and a release-level source URL. History was restricted through 14 November; later-dated snapshot reference periods were excluded. No value or direction-of-change claim is published.",
+      "note": "Australian finance snapshot and date-bounded history reviewed. No independently verified publication date and release-level source URL for this reading; reference dates are not release dates. No new figure published.",
       "value": null,
-      "period": "Not verified for publication for 1–14 November 2026",
+      "period": "15–30 November 2026 (Sydney)",
       "publishedAt": null,
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": []
     },
     {
       "id": "metric-2",
       "name": "Consumer sentiment",
-      "note": "Unavailable for publication: finance snapshot and history were queried, but the returned data did not establish both a dated official release and a release-level source URL. History was restricted through 14 November; later-dated snapshot reference periods were excluded. No value or direction-of-change claim is published.",
+      "note": "Australian finance snapshot and date-bounded history reviewed. No independently verified publication date and release-level source URL for this reading; reference dates are not release dates. No new figure published.",
       "value": null,
-      "period": "Not verified for publication for 1–14 November 2026",
+      "period": "15–30 November 2026 (Sydney)",
       "publishedAt": null,
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": []
     },
     {
       "id": "metric-3",
       "name": "Household spending",
-      "note": "Unavailable for publication: finance snapshot and history were queried, but the returned data did not establish both a dated official release and a release-level source URL. History was restricted through 14 November; later-dated snapshot reference periods were excluded. No value or direction-of-change claim is published.",
+      "note": "Australian finance snapshot and date-bounded history reviewed. No independently verified publication date and release-level source URL for this reading; reference dates are not release dates. No new figure published.",
       "value": null,
-      "period": "Not verified for publication for 1–14 November 2026",
+      "period": "15–30 November 2026 (Sydney)",
       "publishedAt": null,
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": []
     },
     {
       "id": "metric-4",
       "name": "Retail spending",
-      "note": "Unavailable: finance queries did not supply a retail-sales observation with dated, release-level provenance. Household spending is not relabelled as retail sales.",
+      "note": "Australian finance snapshot and date-bounded history reviewed. No independently verified publication date and release-level source URL for this reading; reference dates are not release dates. No new figure published.",
       "value": null,
-      "period": "Not verified for publication for 1–14 November 2026",
+      "period": "15–30 November 2026 (Sydney)",
       "publishedAt": null,
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": []
     },
     {
       "id": "metric-5",
       "name": "Share of voice",
-      "note": "Unavailable: no measured brand-monitoring dataset, defined universe or measurement methodology is connected; article sampling is not share of voice.",
+      "note": "No market-wide share. For the measured public-title panel only, see Brand visibility in limitations.",
       "value": null,
-      "period": "Not verified for publication for 1–14 November 2026",
+      "period": "15–30 November 2026 (Sydney)",
       "publishedAt": null,
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": []
     },
     {
       "id": "metric-6",
       "name": "Brand sentiment",
-      "note": "Unavailable: individual reviews are attributed opinions, not a representative sentiment measurement.",
+      "note": "No representative sentiment measure.",
       "value": null,
-      "period": "Not verified for publication for 1–14 November 2026",
+      "period": "15–30 November 2026 (Sydney)",
       "publishedAt": null,
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": []
     },
     {
       "id": "metric-7",
       "name": "Price sensitivity",
-      "note": "Unavailable: no representative survey or measured purchasing dataset is available for this public-only research feed.",
+      "note": "No measured price-sensitivity series.",
       "value": null,
-      "period": "Not verified for publication for 1–14 November 2026",
+      "period": "15–30 November 2026 (Sydney)",
       "publishedAt": null,
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": []
     },
     {
       "id": "metric-8",
       "name": "Buying climate",
-      "note": "Unavailable: no validated composite methodology or measured input dataset is available; no synthetic index is generated.",
+      "note": "No validated buying-climate index.",
       "value": null,
-      "period": "Not verified for publication for 1–14 November 2026",
+      "period": "15–30 November 2026 (Sydney)",
       "publishedAt": null,
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-01",
       "sources": []
+    },
+    {
+      "id": "panel-source-wh-reviews",
+      "name": "What Hi-Fi? · reviews",
+      "value": "50",
+      "period": "2026-09-28 to 2026-11-30",
+      "publishedAt": "2026-09-30",
+      "checkedAt": "2026-12-01",
+      "note": "Specialist press",
+      "sources": [
+        {
+          "label": "What Hi-Fi? · reviews",
+          "url": "https://www.whathifi.com/feeds/articletype/review"
+        }
+      ]
+    },
+    {
+      "id": "panel-source-wh-news",
+      "name": "What Hi-Fi? · news",
+      "value": "50",
+      "period": "2026-11-04 to 2026-11-30",
+      "publishedAt": "2026-11-05",
+      "checkedAt": "2026-12-01",
+      "note": "Specialist press",
+      "sources": [
+        {
+          "label": "What Hi-Fi? · news",
+          "url": "https://www.whathifi.com/feeds/articletype/news"
+        }
+      ]
+    },
+    {
+      "id": "panel-source-asr-speakers",
+      "name": "Audio Science Review · speaker discussions",
+      "value": "140",
+      "period": "2026-08-14 to 2026-11-30",
+      "publishedAt": "2026-09-02",
+      "checkedAt": "2026-12-01",
+      "note": "Forums",
+      "sources": [
+        {
+          "label": "Audio Science Review · speaker discussions",
+          "url": "https://www.audiosciencereview.com/forum/index.php?forums/speaker-reviews-measurements-and-discussion.54/"
+        }
+      ]
+    },
+    {
+      "id": "panel-source-darko",
+      "name": "Darko Audio",
+      "value": "15",
+      "period": "2026-07-13 to 2026-11-30",
+      "publishedAt": "2026-07-13",
+      "checkedAt": "2026-12-01",
+      "note": "YouTube",
+      "sources": [
+        {
+          "label": "Darko Audio",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQIcXQ2n0sa-7CD0NtqnrrA"
+        }
+      ]
+    },
+    {
+      "id": "panel-source-erins",
+      "name": "Erin's Audio Corner",
+      "value": "15",
+      "period": "2026-08-17 to 2026-11-30",
+      "publishedAt": "2026-08-17",
+      "checkedAt": "2026-12-01",
+      "note": "YouTube",
+      "sources": [
+        {
+          "label": "Erin's Audio Corner",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCW_IqM21u0J-zsKtCq4Gj2w"
+        }
+      ]
+    },
+    {
+      "id": "panel-source-cheap",
+      "name": "cheapaudioman",
+      "value": "15",
+      "period": "2026-10-27 to 2026-11-30",
+      "publishedAt": "2026-10-30",
+      "checkedAt": "2026-12-01",
+      "note": "YouTube",
+      "sources": [
+        {
+          "label": "cheapaudioman",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkr6cLAnZiz5NH0NzjNK8rg"
+        }
+      ]
     }
   ],
   "actions": [
     {
-      "id": "action-wireless-compatibility",
-      "title": "Prepare compatibility-led wireless demonstrations",
-      "detail": "Editorial proposal: check exact models, firmware, app versions and accessories before demonstrating wireless surround or room correction. Verify operation locally; the cited announcements do not prove every device has received an update.",
-      "brand": "Cross-brand",
+      "id": "compact",
+      "brand": "KEF",
+      "title": "Build a two-question compact-system demo",
+      "detail": "Ask what the listener streams and how much room they have. For a separate streamer and active monitors, confirm volume control and connections before comparing it with an integrated pair.",
       "sourceIds": [
-        "kef-xio-wireless-surround",
-        "wiim-home-3613",
-        "cambridge-roommagic-update",
-        "sonos-november-app-update"
+        "brand-kef",
+        "brand-wiim",
+        "brand-focal"
       ]
     },
     {
-      "id": "action-cd-listening",
-      "title": "Build an attributed CD-listening comparison",
-      "detail": "Editorial proposal: use the Arcam awards article and NAD's feature to explain operation, connections and listening differences. Label awards as editorial judgments and manufacturer technology claims as claims; do not infer a measured CD-sales trend.",
-      "brand": "Cross-brand",
+      "id": "monitor",
+      "brand": "JBL",
+      "title": "Use measurements in a listening comparison",
+      "detail": "Ask about listening distance and placement, then audition at matched levels rather than treating a response curve as a buying decision.",
       "sourceIds": [
-        "arcam-cd-awards",
-        "nad-c569-feature"
+        "brand-jbl"
       ]
     },
     {
-      "id": "action-system-connection-checklist",
-      "title": "Start source-component discussions with connections",
-      "detail": "Editorial proposal: distinguish an external-DAC transport from a turntable with built-in phono and Bluetooth options. Confirm the intended amplification and inputs before suggesting a system.",
-      "brand": "Cross-brand",
-      "sourceIds": [
-        "aurender-n20-review",
-        "denon-dp500bt-coverage",
-        "hegel-buying-guide-context"
-      ]
-    },
-    {
-      "id": "action-personal-listening",
-      "title": "Use familiar recordings and explicit room setup",
-      "detail": "Editorial proposal: invite listeners to choose familiar music and discuss room layout before comparing speakers. This is a demonstration-practice suggestion, not a claim of measured customer demand or conversion improvement.",
+      "id": "imaging",
       "brand": "Marten",
+      "title": "Turn an award mention into a listening question",
+      "detail": "Offer a familiar recording and ask the listener to describe image position and depth before showing the award citation.",
       "sourceIds": [
-        "marten-listening-profile"
-      ]
-    },
-    {
-      "id": "action-seasonal-use-cases",
-      "title": "Organise seasonal content by use case",
-      "detail": "Editorial proposal: structure optional public content around music, movies and room design, following the verified gift-guide theme. Do not publish local offers or availability claims without separate public confirmation.",
-      "brand": "Monitor Audio",
-      "sourceIds": [
-        "monitor-audio-gift-guide"
-      ]
-    },
-    {
-      "id": "action-overseas-verification",
-      "title": "Keep overseas coverage separate from Australian promises",
-      "detail": "Editorial proposal: treat foreign launch schedules, show notices and distribution announcements as research leads. Confirm Australian timing, support and availability independently before offering auditions or making supply commitments.",
-      "brand": "Cross-brand",
-      "sourceIds": [
-        "klipsch-stratos-headphones",
-        "eversolo-japan-distribution",
-        "yg-vesper-future-event",
-        "gryphon-capitol-announcement-context",
-        "linn-343-news-feature"
+        "brand-marten"
       ]
     }
   ],
   "limitations": [
-    "All 29 fixed coverage brands were independently searched and cited public pages reviewed. Checked means evidence was reviewed, not that every brand has an in-period announcement or that the entire web was exhaustively monitored.",
-    "Overall status is partial because Australian macroeconomic release-level provenance remains unavailable in the finance results. Snapshot and date-bounded history were reviewed; unverifiable values and later-dated reference periods are not published.",
-    "The scheduled 15 November 2026 run covers 1–14 November inclusive in Australia/Sydney. generatedAt is the actual preparation instant; nextRefreshAt is 1 December 2026 at 00:00 AEDT, not a rolling interval.",
-    "A development can be a newly published review, software release note, report or editorial feature. It is not automatically a product launch. Overseas events occurring before or after this window retain their actual event dates.",
-    "Older and undated material is context. Search crawl dates, site clocks, issue-cover dates and page-modification dates are not substituted for article or release dates.",
-    "Gryphon's metadata date of 6 November differs from its 13 November body dateline; its item is context with a null publicationDate. NAD's displayed 12 November article date is retained despite 11 November extraction metadata. Sonos's 9 November UTC post timestamp is retained alongside its 10 November heading.",
-    "Wilson Audio's reviewed index lacks precise dates; Boulder and Magico's reviewed index entries are older than the window. These are evidence limitations, not proof of no news.",
-    "The library listing for Stereophile's December issue provides a 10 November release date but not the full Vivid Audio review or award text. No new award result is inferred from a table of contents.",
-    "The fixed label Moon Audio refers to MOON by Simaudio, not the similarly named retailer.",
-    "Manufacturer marketing, sponsored content, retailer articles and editorial reviews are labelled as such. Product specifications and subjective opinions are not independent test measurements.",
-    "Foreign announcements do not establish Australian stock, pricing, local launch dates, warranty arrangements or demand. No overseas price is presented as an Australian offer.",
-    "No representative dataset or methodology is available for mention volumes, share of voice, sentiment, price sensitivity or a buying-climate index. These are not estimated from search counts or sampled articles.",
-    "Implications and actions are editorial suggestions tied to cited public evidence, not facts about individual customers, account plans or authority to transact.",
-    "Only public research was consulted. No private sales files, customer records, account plans, login data, emails, dashboard source or databases were accessed for this refresh.",
-    "This publication updates only the authorised public research feed and archive. It neither publishes app code nor verifies whether the dashboard's feed integration has been released."
+    "29 fixed brands searched; all 29 coverage rows cite a checked public page. Checked does not mean a launch or an exhaustive search. Overall report partial: Australian macro publication metadata was insufficient for release-level verification.",
+    "Brand visibility | 15–30 November 2026, Sydney: 9 observed brand mentions across 8 distinct public titles. KEF 4/9 (44.4%); JBL 2/9 (22.2%); Focal, WiiM and NAD 1/9 each (11.1%); other tracked brands had no qualifying title in this panel window. Shares are rounded and apply only to this sample.",
+    "By source: specialist press 3 mentions (What Hi-Fi? news and reviews); forums 6 (Audio Science Review speaker discussions); YouTube 0 qualifying title mentions (Darko Audio, Erin’s Audio Corner, cheapaudioman). All six listings were read and their observed windows span 15–30 November. This is not all specialist press, forums or YouTube.",
+    "Within this window: 5 observed mentions on 15–22 Nov and 4 on 23–30 Nov. KEF was named twice in each half; JBL twice in the latter half. No change in underlying demand is inferred. No prior-fortnight growth rate: the prior What Hi-Fi? news listing did not cover that whole window.",
+    "Counting rule: one explicit tracked brand per canonical item title, dated in Sydney. Multi-brand titles count once per named brand. No replies, views, transcripts, audience sentiment or sales. A missing coverage window is a gap; older partial windows are lower bounds.",
+    "Dated reviews, buying guides and forum questions are identified as such; report dates are not necessarily product launch dates. Overseas awards and pricing stories do not establish local availability, stock or demand. Item publication dates follow the source; panel Sydney dates can fall a day later."
   ]
 }
